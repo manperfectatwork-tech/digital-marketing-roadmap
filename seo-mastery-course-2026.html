@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Complete SEO Mastery Course 2026 — Beginner to Expert</title>
+<style>
+  :root{
+    --bg:#0f1216; --panel:#161b22; --panel2:#1c232c; --border:#2a323c;
+    --text:#e6edf3; --muted:#9aa7b4; --accent:#3fb950; --accent2:#58a6ff;
+    --crit:#f85149; --high:#d29922; --med:#e3b341; --code:#0d1117;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg); color:var(--text); line-height:1.65; font-size:16px;
+  }
+  a{color:var(--accent2); text-decoration:none;}
+  a:hover{text-decoration:underline;}
+
+  /* Layout */
+  .wrap{display:flex; max-width:1400px; margin:0 auto;}
+  .sidebar{
+    width:300px; flex-shrink:0; position:sticky; top:0; height:100vh;
+    overflow-y:auto; padding:24px 18px; background:var(--panel); border-right:1px solid var(--border);
+  }
+  .content{flex:1; min-width:0; padding:40px 48px; max-width:980px;}
+
+  /* Sidebar */
+  .sidebar h2{font-size:15px; color:var(--accent); margin:0 0 14px; letter-spacing:.5px;}
+  .sidebar ol{list-style:none; padding:0; margin:0; counter-reset:sec;}
+  .sidebar li{margin:2px 0;}
+  .sidebar a{display:block; padding:6px 10px; border-radius:6px; color:var(--muted); font-size:13.5px;}
+  .sidebar a:hover{background:var(--panel2); color:var(--text); text-decoration:none;}
+  .sidebar .grp{margin-top:16px; font-size:11px; text-transform:uppercase; letter-spacing:1px; color:#6b7785; padding:0 10px;}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#13361f 0%,#0f1216 60%); border:1px solid var(--border);
+    border-radius:16px; padding:36px 32px; margin-bottom:36px;
+  }
+  .hero h1{margin:0 0 8px; font-size:34px; line-height:1.2;}
+  .hero .sub{color:var(--muted); font-size:17px; margin:0;}
+  .badge{display:inline-block; background:var(--accent); color:#06200d; font-weight:700;
+    padding:4px 12px; border-radius:20px; font-size:12px; letter-spacing:.5px; margin-bottom:14px;}
+
+  /* Sections */
+  section{margin-bottom:56px; scroll-margin-top:20px;}
+  section h2.sec{
+    font-size:26px; border-bottom:2px solid var(--accent); padding-bottom:10px; margin:0 0 8px;
+  }
+  .sec-num{color:var(--accent); font-size:14px; font-weight:700; letter-spacing:1px; display:block; margin-bottom:2px;}
+  h3{font-size:20px; color:#fff; margin:28px 0 8px;}
+  h4{font-size:16px; color:var(--accent2); margin:20px 0 6px;}
+  p{margin:10px 0;}
+  ul,ol{padding-left:22px;}
+  li{margin:5px 0;}
+
+  /* Callouts */
+  .note{border-left:4px solid var(--accent2); background:var(--panel); padding:12px 16px; border-radius:0 8px 8px 0; margin:16px 0;}
+  .warn{border-left:4px solid var(--crit); background:#231619; padding:12px 16px; border-radius:0 8px 8px 0; margin:16px 0;}
+  .new{border-left:4px solid var(--accent); background:#13211a; padding:12px 16px; border-radius:0 8px 8px 0; margin:16px 0;}
+  .tip{border-left:4px solid var(--high); background:#211d12; padding:12px 16px; border-radius:0 8px 8px 0; margin:16px 0;}
+  .def{background:var(--panel2); border:1px dashed var(--border); padding:10px 14px; border-radius:8px; margin:14px 0; font-size:14.5px;}
+
+  /* Tables */
+  .tbl{overflow-x:auto; margin:16px 0;}
+  table{border-collapse:collapse; width:100%; font-size:14px;}
+  th,td{border:1px solid var(--border); padding:9px 12px; text-align:left; vertical-align:top;}
+  th{background:var(--panel2); color:var(--accent); font-weight:600;}
+  tr:nth-child(even) td{background:rgba(255,255,255,.02);}
+
+  /* Code & checklists */
+  pre{background:var(--code); border:1px solid var(--border); border-radius:8px; padding:16px;
+    overflow-x:auto; font-size:13px; line-height:1.5;}
+  code{font-family:"SF Mono",Consolas,Monaco,monospace; color:#79c0ff;}
+  pre code{color:#c9d1d9;}
+  .check{background:var(--code); border:1px solid var(--border); border-radius:8px; padding:14px 18px; font-family:"SF Mono",Consolas,monospace; font-size:13px; white-space:pre-wrap; line-height:1.7; margin:14px 0;}
+
+  /* pills */
+  .pill{display:inline-block; padding:2px 9px; border-radius:12px; font-size:11px; font-weight:700; letter-spacing:.3px;}
+  .crit{background:#3d1518; color:#ff7b72;}
+  .hi{background:#3a2e10; color:#e3b341;}
+  .med{background:#2d2a12; color:#e3d341;}
+  .base{background:#16302a; color:#56d364;}
+  .exercise{background:var(--panel); border:1px solid var(--accent); border-radius:10px; padding:14px 18px; margin:18px 0;}
+  .exercise strong{color:var(--accent);}
+
+  hr{border:none; border-top:1px solid var(--border); margin:40px 0;}
+  .toc-top{display:none;}
+  footer{color:var(--muted); font-size:13px; border-top:1px solid var(--border); padding-top:20px; margin-top:40px;}
+
+  /* Mobile */
+  @media (max-width:900px){
+    .wrap{flex-direction:column;}
+    .sidebar{position:relative; width:100%; height:auto; border-right:none; border-bottom:1px solid var(--border);}
+    .content{padding:24px 18px;}
+    .hero h1{font-size:26px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <!-- SIDEBAR / TOC -->
+  <nav class="sidebar">
+    <h2>🥋 SEO Mastery 2026</h2>
+    <div class="grp">Part 1 · Foundations</div>
+    <ol>
+      <li><a href="#s1">1. SEO Fundamentals</a></li>
+      <li><a href="#s2">2. Complete SEO Types</a></li>
+      <li><a href="#s3">3. 2026 Ranking Factors</a></li>
+      <li><a href="#s4">4. Keyword Research</a></li>
+      <li><a href="#s5">5. Competitor Analysis</a></li>
+    </ol>
+    <div class="grp">Part 2 · On-Site & Off-Site</div>
+    <ol>
+      <li><a href="#s6">6. On-Page Checklist</a></li>
+      <li><a href="#s7">7. Technical SEO</a></li>
+      <li><a href="#s8">8. Link Building</a></li>
+      <li><a href="#s9">9. AI SEO + Prompts</a></li>
+      <li><a href="#s10">10. Best Tools 2026</a></li>
+    </ol>
+    <div class="grp">Part 3 · Strategy & Money</div>
+    <ol>
+      <li><a href="#s11">11. AI Websites for SEO</a></li>
+      <li><a href="#s12">12. Content Marketing</a></li>
+      <li><a href="#s13">13. Local SEO</a></li>
+      <li><a href="#s14">14. SEO Audit Framework</a></li>
+      <li><a href="#s15">15. Client Acquisition</a></li>
+    </ol>
+    <div class="grp">Part 4 · Mastery</div>
+    <ol>
+      <li><a href="#s16">16. Practical Projects</a></li>
+      <li><a href="#s17">17. 90-Day Roadmap</a></li>
+      <li><a href="#s18">18. Expert Strategies</a></li>
+      <li><a href="#s19">19. Mistakes to Avoid</a></li>
+      <li><a href="#s20">20. Complete Playbook</a></li>
+    </ol>
+  </nav>
+
+  <!-- CONTENT -->
+  <main class="content">
+    <div class="hero">
+      <span class="badge">2026 EDITION</span>
+      <h1>Complete SEO Mastery Course</h1>
+      <p class="sub">Beginner → Expert · 20 sections · AI Search, GEO, E-E-A-T, Technical SEO, Content, Local, Link Building & Monetization.</p>
+    </div>
+
+    <div class="note"><strong>How to read this:</strong> every concept goes <em>Plain English → Example → Why it matters in 2026</em>. Jargon is defined the first time it appears. Don't memorize — understand.</div>
+
+    <!-- ============ SECTION 1 ============ -->
+    <section id="s1">
+      <span class="sec-num">SECTION 1</span>
+      <h2 class="sec">SEO Fundamentals</h2>
+
+      <h3>What SEO is</h3>
+      <p><strong>SEO (Search Engine Optimization)</strong> = the practice of getting free ("organic") traffic from search engines by making your website the best, most trustworthy answer to what people search for.</p>
+      <ul>
+        <li><strong>Analogy:</strong> A search engine is a librarian. SEO makes your book so well-written, well-labeled, and well-recommended that the librarian hands it to people first.</li>
+        <li><strong>Organic vs Paid:</strong> Organic = you earn the spot. Paid (ads) = you buy the spot.</li>
+      </ul>
+
+      <h3>How Google Search works (3 steps)</h3>
+      <p>Google does three jobs: <strong>Crawl → Index → Rank.</strong></p>
+      <h4>Crawling</h4>
+      <p>Google sends bots ("crawlers"/"spiders"; the main one is <strong>Googlebot</strong>) that follow links to discover pages. If no link points to a page and it's not in your sitemap, Google may never find it.</p>
+      <h4>Indexing</h4>
+      <p>After crawling, Google analyzes the page and stores it in a giant database called the <strong>index</strong>. <em>Crawled ≠ indexed</em> — Google may crawl and decide not to index low-quality or duplicate pages.</p>
+      <h4>Ranking</h4>
+      <p>When someone searches, Google sorts all indexed pages and decides the order — that order is the <strong>ranking</strong>.</p>
+
+      <h3>Search intent &amp; user intent</h3>
+      <p><strong>Search intent</strong> = the real reason behind a search. Match it or you won't rank.</p>
+      <div class="tbl"><table>
+        <tr><th>Intent</th><th>What user wants</th><th>Example query</th></tr>
+        <tr><td>Informational</td><td>Learn something</td><td>"how to tie a tie"</td></tr>
+        <tr><td>Navigational</td><td>Find a specific site/brand</td><td>"youtube login"</td></tr>
+        <tr><td>Commercial</td><td>Research before buying</td><td>"best CRM for small business"</td></tr>
+        <tr><td>Transactional</td><td>Buy/do something now</td><td>"buy iphone 16 pro"</td></tr>
+      </table></div>
+
+      <h3>SERP</h3>
+      <p><strong>SERP (Search Engine Results Page)</strong> = the page after searching. In 2026 it includes AI Overview, ads, the "10 blue links," featured snippets, People Also Ask, images, videos, and map packs.</p>
+
+      <h3>Google algorithm basics</h3>
+      <p>The <strong>algorithm</strong> = the formula (hundreds of signals) Google uses to rank: relevance, quality, E-E-A-T, usability, and context. A few times a year Google runs big <strong>core updates</strong> that reshuffle rankings (e.g., one rolled out around May 2026).</p>
+
+      <h3>AI Search Engines</h3>
+      <p>Engines that <em>write you an answer</em> instead of just listing links: <strong>ChatGPT Search, Perplexity, Google AI Mode, Microsoft Copilot.</strong></p>
+
+      <h3>Google SGE / AI Overview</h3>
+      <p><strong>AI Overview</strong> (formerly SGE = Search Generative Experience) = the AI-written summary at the very top of Google results.</p>
+      <div class="new">🆕 <strong>2026 reality:</strong> appears on roughly <strong>47–48% of US searches</strong>, sits above normal results, and reduces clicks to position #1 by an estimated <strong>15–30%</strong>. Being <em>cited inside</em> the AI Overview is now a goal, not just ranking #1.</div>
+
+      <h3>Bing AI Search</h3>
+      <p>Microsoft Bing integrates <strong>Copilot</strong> into search. Smaller share than Google but easier to rank in — don't ignore the free Bing Webmaster Tools.</p>
+
+      <h3>Future of SEO in 2026</h3>
+      <div class="new">🆕 Search is fragmented (Google + AI engines + YouTube + TikTok + Reddit). GEO sits next to SEO. Brand &amp; entity signals matter more than ever.</div>
+      <div class="warn">🕸️ <strong>Dead/dying:</strong> keyword-density tricks, thin AI-spun content, exact-match domains, buying links.<br>✅ <strong>Still core:</strong> intent matching, genuinely helpful content, technical health, real authority.</div>
+
+      <div class="exercise"><strong>📝 Exercise 1:</strong> Search 3 queries in your hobby. Label each intent and note whether an AI Overview appears + which sites get cited.</div>
+    </section>
+
+    <!-- ============ SECTION 2 ============ -->
+    <section id="s2">
+      <span class="sec-num">SECTION 2</span>
+      <h2 class="sec">Complete SEO Types</h2>
+      <p>For each: <em>Purpose · Key factors · Tools · Example · Common mistake · Implementation.</em></p>
+      <div class="tbl"><table>
+        <tr><th>Type</th><th>Purpose</th><th>Key factors</th><th>Example / mistake</th></tr>
+        <tr><td><strong>1. On-Page</strong></td><td>Optimize on-page elements</td><td>Title, headings, content, internal links, schema</td><td>Rewrite weak titles · Mistake: keyword stuffing</td></tr>
+        <tr><td><strong>2. Off-Page</strong></td><td>Build authority off-site</td><td>Backlink quality, brand mentions, PR</td><td>News link to your study · Mistake: buying links</td></tr>
+        <tr><td><strong>3. Technical</strong></td><td>Crawl/index/render health</td><td>Speed, CWV, indexing, schema, HTTPS</td><td>Fix broken robots.txt · Mistake: accidental noindex</td></tr>
+        <tr><td><strong>4. Local</strong></td><td>Rank "near me" + Maps</td><td>GBP, reviews, citations, local links</td><td>Plumber in map pack · Mistake: inconsistent NAP</td></tr>
+        <tr><td><strong>5. Ecommerce</strong></td><td>Rank product/category pages</td><td>Product schema, category content, reviews, speed</td><td>Optimize category page · Mistake: duplicate descriptions</td></tr>
+        <tr><td><strong>6. Programmatic</strong></td><td>Pages at scale from data</td><td>Template quality, unique value, internal links</td><td>Zapier integration pages · Mistake: thin doorway pages</td></tr>
+        <tr><td><strong>7. Enterprise</strong></td><td>SEO for huge sites/orgs</td><td>Scalable architecture, crawl budget, governance</td><td>2M-URL retailer · Mistake: non-scalable manual fixes</td></tr>
+        <tr><td><strong>8. International</strong></td><td>Rank across countries/langs</td><td>hreflang, URL structure, localization</td><td>/en/ + /fr/ · Mistake: wrong/missing hreflang</td></tr>
+        <tr><td><strong>9. YouTube</strong></td><td>Rank videos</td><td>Title, thumbnail/CTR, watch time, captions</td><td>Curiosity thumbnail · Mistake: weak title/thumbnail</td></tr>
+        <tr><td><strong>10. App Store (ASO)</strong></td><td>Rank apps</td><td>Title, keywords, icon, screenshots, ratings</td><td>Meditation app · Mistake: ignoring reviews</td></tr>
+        <tr><td><strong>11. AI SEO</strong></td><td>Use AI + optimize for AI</td><td>Structured quotable content, entities, schema</td><td>Cluster 500 keywords fast · Mistake: raw AI content</td></tr>
+        <tr><td><strong>12. Semantic</strong></td><td>Optimize for meaning</td><td>Topic coverage, related entities, NLP</td><td>Full "coffee" coverage · Mistake: one keyword in isolation</td></tr>
+        <tr><td><strong>13. Topical Authority</strong></td><td>Own a subject</td><td>Breadth+depth, internal linking, consistency</td><td>Own "home espresso" · Mistake: random posts</td></tr>
+        <tr><td><strong>14. Entity-Based</strong></td><td>Connect to Knowledge Graph</td><td>Clear entities, schema, NAP, Wikidata</td><td>"Apple" company vs fruit · Mistake: ambiguous content</td></tr>
+      </table></div>
+      <div class="def">🏷️ <strong>Knowledge Graph</strong> = Google's database of real-world things (people, places, brands) and their relationships.</div>
+      <div class="exercise"><strong>📝 Exercise 2:</strong> Pick ONE SEO type that fits your goal and write 2 sentences on why.</div>
+    </section>
+
+    <!-- ============ SECTION 3 ============ -->
+    <section id="s3">
+      <span class="sec-num">SECTION 3</span>
+      <h2 class="sec">2026 Google Ranking Factors (by importance)</h2>
+      <div class="note">Caveat: Google has 100s of signals and doesn't publish weights. This reflects 2026 practitioner consensus + Google guidance — priorities, not gospel.</div>
+      <div class="tbl"><table>
+        <tr><th>#</th><th>Factor</th><th>What it means</th><th>Priority</th></tr>
+        <tr><td>1</td><td>Search Intent Matching</td><td>Page matches what searcher wants</td><td><span class="pill crit">Critical</span></td></tr>
+        <tr><td>2</td><td>Helpful, Original Content</td><td>Useful, "non-commodity," people-first</td><td><span class="pill crit">Critical</span></td></tr>
+        <tr><td>3</td><td>E-E-A-T</td><td>Experience, Expertise, Authority, Trust</td><td><span class="pill crit">Critical</span></td></tr>
+        <tr><td>4</td><td>Topical Authority</td><td>Deep, comprehensive subject coverage</td><td><span class="pill crit">Critical</span></td></tr>
+        <tr><td>5</td><td>Link Quality</td><td>Few authoritative &gt; many spammy</td><td><span class="pill hi">High</span></td></tr>
+        <tr><td>6</td><td>Semantic Relevance</td><td>Full meaning + related entities</td><td><span class="pill hi">High</span></td></tr>
+        <tr><td>7</td><td>User Experience</td><td>Clean, non-intrusive (no aggressive popups)</td><td><span class="pill hi">High</span></td></tr>
+        <tr><td>8</td><td>Core Web Vitals</td><td>Speed &amp; stability metrics</td><td><span class="pill hi">High</span></td></tr>
+        <tr><td>9</td><td>Internal Linking</td><td>How equity &amp; context flow</td><td><span class="pill hi">High (underused!)</span></td></tr>
+        <tr><td>10</td><td>Entity / Brand Authority</td><td>Google &amp; AI recognize your brand</td><td><span class="pill hi">High (rising)</span></td></tr>
+        <tr><td>11</td><td>AI Overview Optimization (GEO)</td><td>Structured, quotable, citable</td><td><span class="pill med">Rising fast</span></td></tr>
+        <tr><td>12</td><td>User Engagement Signals</td><td>Clicks, satisfaction (indirect)</td><td><span class="pill med">Medium</span></td></tr>
+        <tr><td>13</td><td>Content Freshness</td><td>Updated for time-sensitive topics</td><td><span class="pill med">Medium</span></td></tr>
+        <tr><td>14</td><td>Mobile-friendly &amp; HTTPS</td><td>Baseline requirements</td><td><span class="pill base">Baseline</span></td></tr>
+      </table></div>
+      <h3>Core Web Vitals (memorize)</h3>
+      <div class="tbl"><table>
+        <tr><th>Metric</th><th>Measures</th><th>Target</th></tr>
+        <tr><td><strong>LCP</strong> (Largest Contentful Paint)</td><td>Load speed</td><td>&lt; 2.5s</td></tr>
+        <tr><td><strong>INP</strong> (Interaction to Next Paint)</td><td>Responsiveness (replaced FID)</td><td>&lt; 200ms</td></tr>
+        <tr><td><strong>CLS</strong> (Cumulative Layout Shift)</td><td>Visual stability</td><td>&lt; 0.1</td></tr>
+      </table></div>
+      <div class="exercise"><strong>📝 Exercise 3:</strong> Run a site through PageSpeed Insights. Record LCP, INP, CLS. Are they green?</div>
+    </section>
+
+    <!-- ============ SECTION 4 ============ -->
+    <section id="s4">
+      <span class="sec-num">SECTION 4</span>
+      <h2 class="sec">Keyword Research Mastery</h2>
+      <p>A <strong>keyword</strong> = any phrase people search. Find phrases with <em>demand</em>, <em>low enough difficulty</em>, and <em>business value</em>.</p>
+      <h3>Research from scratch (5 steps)</h3>
+      <ol>
+        <li><strong>Seed topics:</strong> 5–10 core topics.</li>
+        <li><strong>Expand:</strong> pull related keywords + questions.</li>
+        <li><strong>Pull metrics:</strong> volume + difficulty + intent.</li>
+        <li><strong>Cluster:</strong> group same-meaning keywords into one page.</li>
+        <li><strong>Prioritize:</strong> value × winnability.</li>
+      </ol>
+      <h3>Keyword types</h3>
+      <div class="tbl"><table>
+        <tr><th>Type</th><th>Definition</th><th>Example</th><th>Best for</th></tr>
+        <tr><td>Short-tail</td><td>1–2 words, huge volume, hard</td><td>"coffee"</td><td>Pillar (long game)</td></tr>
+        <tr><td>Long-tail</td><td>3+ words, specific, easier</td><td>"best espresso machine under $500"</td><td>Beginners ✅</td></tr>
+        <tr><td>Informational</td><td>Wants to learn</td><td>"how to froth milk"</td><td>Blog posts</td></tr>
+        <tr><td>Commercial</td><td>Researching to buy</td><td>"best budget espresso machine"</td><td>Comparison posts</td></tr>
+        <tr><td>Transactional</td><td>Ready to act</td><td>"buy Breville Barista Express"</td><td>Product pages</td></tr>
+        <tr><td>Navigational</td><td>Wants a brand</td><td>"Breville support"</td><td>Brand pages</td></tr>
+        <tr><td>Buyer intent</td><td>Strong purchase signal</td><td>"espresso machine free shipping"</td><td>Money pages</td></tr>
+      </table></div>
+      <h3>Key metrics</h3>
+      <ul>
+        <li><strong>Search Volume:</strong> estimated monthly searches.</li>
+        <li><strong>Keyword Difficulty (KD):</strong> 0–100 ranking difficulty. Beginners target <strong>KD &lt; 20–30</strong>.</li>
+      </ul>
+      <div class="new">🆕 <strong>2026:</strong> chase <em>traffic potential + business value</em>, not raw volume. A low-volume buyer keyword can outearn a high-volume info keyword.</div>
+      <h3>Clustering &amp; topic clusters</h3>
+      <ul>
+        <li><strong>Keyword clustering:</strong> group same-intent keywords into ONE page.</li>
+        <li><strong>Topic cluster:</strong> a <em>pillar page</em> (broad) linked to many <em>cluster pages</em> (subtopics).</li>
+      </ul>
+      <div class="tip"><strong>Mini case study:</strong> A new coffee blog can't beat "espresso machine" (KD 80). It targets 40 long-tail terms (KD 5–20), builds a cluster, earns authority, ranks page 1 for dozens within ~6 months, then competes for bigger terms.</div>
+      <div class="exercise"><strong>📝 Exercise 4:</strong> Build a 20-keyword list (Keyword | Intent | Volume | Difficulty | Cluster). Group into 3–5 clusters.</div>
+    </section>
+
+    <!-- ============ SECTION 5 ============ -->
+    <section id="s5">
+      <span class="sec-num">SECTION 5</span>
+      <h2 class="sec">Competitor Analysis Masterclass</h2>
+      <p>Competitors already told Google what works. <strong>Reverse-engineer the winners.</strong></p>
+      <h3>Tools</h3>
+      <div class="tbl"><table>
+        <tr><th>Tool</th><th>Best for</th><th>Free option?</th></tr>
+        <tr><td>Ahrefs</td><td>Backlinks, keywords, content gap</td><td>Free Webmaster Tools + free tools</td></tr>
+        <tr><td>Semrush</td><td>All-in-one: keywords, traffic, gaps</td><td>Limited free account</td></tr>
+        <tr><td>Moz</td><td>Domain Authority, link research</td><td>Free MozBar</td></tr>
+        <tr><td>SimilarWeb</td><td>Traffic estimates &amp; sources</td><td>Free tier/extension</td></tr>
+        <tr><td>Ubersuggest</td><td>Budget keyword + competitor data</td><td>Limited free daily</td></tr>
+        <tr><td>SEOquake</td><td>Quick on-page/SERP metrics</td><td>100% free</td></tr>
+      </table></div>
+      <div class="def">🏷️ <strong>DA (Domain Authority)</strong> = a Moz score (1–100) predicting ranking strength. Third-party metric, <em>not</em> a Google factor.</div>
+      <h3>The 6 core analyses</h3>
+      <ol>
+        <li><strong>Traffic analysis</strong> — how much, which pages.</li>
+        <li><strong>Backlink analysis</strong> — who links to them.</li>
+        <li><strong>Content gap</strong> — topics they cover, you don't.</li>
+        <li><strong>Keyword gap</strong> — keywords they rank for, you don't.</li>
+        <li><strong>Link gap</strong> — sites linking to competitors but not you.</li>
+        <li><strong>Top pages</strong> — their best URLs/formats.</li>
+      </ol>
+      <h3>Framework (benchmark table)</h3>
+      <div class="tbl"><table>
+        <tr><th>Metric</th><th>You</th><th>Comp A</th><th>Comp B</th><th>Comp C</th></tr>
+        <tr><td>Est. organic traffic</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Referring domains</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td># ranking keywords</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Top page</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Avg content depth</td><td></td><td></td><td></td><td></td></tr>
+        <tr><td>Publishing freq</td><td></td><td></td><td></td><td></td></tr>
+      </table></div>
+      <p>Then: keyword gap + content gap → 20 opportunities → backlink mining → prioritize by <strong>Impact × Ease</strong> → action plan.</p>
+      <div class="exercise"><strong>📝 Exercise 5:</strong> Find your top 3 SERP competitors and fill the benchmark table with free tools. Identify ONE content gap to fill this week.</div>
+    </section>
+
+    <hr>
+
+    <!-- ============ SECTION 6 ============ -->
+    <section id="s6">
+      <span class="sec-num">SECTION 6</span>
+      <h2 class="sec">Complete On-Page SEO Checklist</h2>
+      <p><strong>On-page SEO</strong> = everything you control on the page itself.</p>
+      <h4>Title tags</h4>
+      <p>~50–60 chars, keyword near front, compelling. ❌ "Home | My Coffee Blog" → ✅ "11 Best Espresso Machines Under $500 (2026 Tested)".</p>
+      <h4>Meta descriptions</h4>
+      <p>~140–160 chars, keyword + benefit + soft CTA. Not a direct ranking factor but affects clicks.</p>
+      <h4>URL structure</h4>
+      <p>Short, readable, keyword-included, hyphens, lowercase. ❌ <code>/p?id=8842</code> → ✅ <code>/best-espresso-machines-under-500</code>.</p>
+      <h4>H1–H6 headings</h4>
+      <p>One H1; logical H2/H3. Clear structure helps AI engines extract &amp; cite content.</p>
+      <h4>Keyword placement</h4>
+      <p>Title, H1, first 100 words, one H2, URL, image alt, meta — <em>naturally</em>. No stuffing.</p>
+      <h4>Internal &amp; external linking</h4>
+      <p>Link related pages with descriptive anchor text (✅ "how to froth milk", ❌ "click here"). Link out to credible sources; use <code>nofollow</code>/<code>sponsored</code> for paid links.</p>
+      <h4>Image SEO</h4>
+      <p>Descriptive filename, alt text, compression, WebP/AVIF, width/height set (helps CLS).</p>
+      <h4>Schema &amp; entity optimization</h4>
+      <p>Add Article/FAQ/Product/Review/Breadcrumb schema; name entities explicitly + Organization/Person schema.</p>
+      <div class="new">🆕 <strong>2026:</strong> schema is "no longer optional" — it's how you teach AI engines about your content.</div>
+      <h3>Professional On-Page Checklist</h3>
+      <div class="check">CONTENT
+[ ] Matches search intent (checked top 5)
+[ ] Comprehensive — subtopics &amp; PAA
+[ ] Original insight / first-hand experience
+[ ] Clear author with bio + credentials
+[ ] Updated date where relevant
+
+KEYWORDS &amp; STRUCTURE
+[ ] Primary keyword in title, H1, first 100 words, URL
+[ ] One H1; logical H2/H3
+[ ] Natural synonyms (no stuffing)
+
+META
+[ ] Title 50–60 chars, keyword front-loaded
+[ ] Meta description 140–160 chars + CTA
+[ ] Clean, short, keyword-rich URL
+
+LINKS
+[ ] 3–5+ internal links, descriptive anchors
+[ ] 1–2 authoritative external links
+[ ] No broken links
+
+MEDIA
+[ ] Images compressed + WebP/AVIF
+[ ] Filenames + alt text
+[ ] Width/height set
+
+TECHNICAL ON-PAGE
+[ ] Mobile-friendly
+[ ] Schema added &amp; validated
+[ ] Core Web Vitals green
+[ ] Answer-first summary near top (GEO)</div>
+      <div class="exercise"><strong>📝 Exercise 6:</strong> Score one page against this checklist; fix the 3 biggest gaps.</div>
+    </section>
+
+    <!-- ============ SECTION 7 ============ -->
+    <section id="s7">
+      <span class="sec-num">SECTION 7</span>
+      <h2 class="sec">Technical SEO Masterclass</h2>
+      <p><strong>Technical SEO</strong> = making sure Google can find, crawl, render, and index your site without obstacles.</p>
+      <h4>Robots.txt</h4>
+      <pre><code>User-agent: *
+Disallow: /admin/
+Sitemap: https://yoursite.com/sitemap.xml</code></pre>
+      <div class="warn">⚠️ <code>Disallow: /</code> blocks your ENTIRE site — the #1 catastrophic beginner error.</div>
+      <h4>XML Sitemaps</h4>
+      <p>Lists important URLs; submit in Search Console. Usually auto-generated (Yoast/RankMath).</p>
+      <h4>Canonical tags</h4>
+      <pre><code>&lt;link rel="canonical" href="https://yoursite.com/preferred-page/"&gt;</code></pre>
+      <h4>Crawl budget</h4>
+      <p>Pages Google crawls in a period. Matters for large sites — block junk, fix redirect chains.</p>
+      <h4>Page speed &amp; Core Web Vitals</h4>
+      <p>Compress images, lazy-load, minify, CDN, caching. Targets: LCP &lt; 2.5s, INP &lt; 200ms, CLS &lt; 0.1.</p>
+      <h4>Structured data (JSON-LD)</h4>
+      <pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Best Espresso Machines Under $500 (2026)",
+  "author": {"@type": "Person", "name": "Jane Doe"},
+  "datePublished": "2026-06-01",
+  "publisher": {"@type": "Organization", "name": "Coffee Lab"}
+}
+&lt;/script&gt;</code></pre>
+      <div class="new">🆕 <strong>2026:</strong> trust signals (freshness, authorship) are increasingly cross-checked against your structured data.</div>
+      <h4>HTTPS, Redirects, Mobile</h4>
+      <p>HTTPS mandatory (free SSL). Use <strong>301</strong> (permanent, passes authority) vs <strong>302</strong> (temporary); avoid redirect chains. Google uses <strong>mobile-first indexing</strong>.</p>
+      <h3>Mini Technical Audit</h3>
+      <div class="check">[ ] robots.txt not blocking important pages
+[ ] sitemap.xml exists + submitted
+[ ] HTTPS sitewide (no mixed content)
+[ ] No accidental noindex on key pages
+[ ] Core Web Vitals green
+[ ] Mobile-friendly
+[ ] Canonicals correct
+[ ] No broken links / 404s
+[ ] Redirects 301 + no chains
+[ ] Schema passes Rich Results Test
+[ ] Crawl with Screaming Frog</div>
+      <div class="exercise"><strong>📝 Exercise 7:</strong> Crawl a small site with Screaming Frog (free ≤500 URLs). Find one issue + how you'd fix it.</div>
+    </section>
+
+    <!-- ============ SECTION 8 ============ -->
+    <section id="s8">
+      <span class="sec-num">SECTION 8</span>
+      <h2 class="sec">Link Building Masterclass</h2>
+      <p><strong>Link building</strong> = earning links from other sites. Each quality link is a "vote" of trust.</p>
+      <h3>The 3 hats</h3>
+      <div class="tbl"><table>
+        <tr><th>Hat</th><th>What it is</th><th>Risk</th></tr>
+        <tr><td>White Hat</td><td>Earn links legit (content, outreach, PR)</td><td>✅ Safe — do this</td></tr>
+        <tr><td>Grey Hat</td><td>Bending guidelines at scale</td><td>⚠️ Risky</td></tr>
+        <tr><td>Black Hat</td><td>Buying links, PBNs, link farms</td><td>❌ Penalties</td></tr>
+      </table></div>
+      <div class="warn">⚠️ Buying links, link schemes, and PBNs violate Google's spam policies and can tank your site. <strong>White-hat only.</strong></div>
+      <h3>What makes a GOOD link</h3>
+      <p>Relevance · Authority · Editorial (natural) · Dofollow · Diverse anchor text.</p>
+      <h3>White-hat strategies (2026)</h3>
+      <ul>
+        <li><strong>Guest posting</strong> — quality articles on real, relevant sites.</li>
+        <li><strong>HARO alternatives</strong> — Connectively, Featured.com, Qwoted, SourceBottle, Help a B2B Writer. Be a quoted source → news links + E-E-A-T.</li>
+        <li><strong>Digital PR</strong> — original data/surveys/free tools pitched to journalists.</li>
+        <li><strong>Broken link building</strong> — find broken links, suggest your replacement.</li>
+        <li><strong>Resource pages</strong> — pitch your asset to "useful links" pages.</li>
+        <li><strong>Link insertions</strong> — add your link to existing relevant articles (must add value).</li>
+        <li><strong>Skyscraper</strong> — make something clearly better, reach out to old linkers.</li>
+      </ul>
+      <div class="new">🆕 <strong>2026 shifts:</strong> brand mentions (even unlinked) act as trust/entity signals; digital PR + original data is the most durable, AI-proof strategy; quality + relevance beats volume.</div>
+      <h3>Outreach email template</h3>
+      <pre><code>Subject: Quick idea for your [topic] article
+
+Hi [Name],
+Loved your piece on [specific detail] — especially [genuine compliment].
+I noticed you linked to [old/broken resource]. I recently published
+[your asset] which [specific added value: updated 2026 data / free tool].
+Might be a useful addition for your readers.
+Either way, keep up the great work!
+[Your name]</code></pre>
+      <div class="exercise"><strong>📝 Exercise 8:</strong> Sign up for Featured.com or Qwoted and answer one journalist query this week. Find 3 resource pages to pitch.</div>
+    </section>
+
+    <!-- ============ SECTION 9 ============ -->
+    <section id="s9">
+      <span class="sec-num">SECTION 9</span>
+      <h2 class="sec">AI SEO Masterclass</h2>
+      <p>Two sides: <strong>(A)</strong> using AI to do SEO faster, <strong>(B)</strong> optimizing to be cited by AI (GEO).</p>
+      <div class="tbl"><table>
+        <tr><th>Tool</th><th>SEO superpower</th></tr>
+        <tr><td>ChatGPT</td><td>Drafting, outlines, clustering, meta tags, schema</td></tr>
+        <tr><td>Claude</td><td>Long-form content, nuanced editing, large-doc analysis</td></tr>
+        <tr><td>Gemini</td><td>Google-ecosystem tasks, research, multimodal</td></tr>
+        <tr><td>Perplexity</td><td>Real-time research with citations; recon</td></tr>
+        <tr><td>NotebookLM</td><td>Turn sources into a knowledge base</td></tr>
+      </table></div>
+      <div class="warn">⚠️ Publishing raw AI content is risky — Google's Helpful Content system rewards people-first content.</div>
+      <div class="new">🆕 <strong>2026 rule:</strong> AI-<em>assisted</em>, human-<em>edited</em>, expertise-<em>added</em>.</div>
+      <h3>Prompt library</h3>
+      <h4>1. Keyword clustering</h4>
+      <pre><code>You are an SEO strategist. Here is a list of 50 keywords: [paste].
+Group them into topic clusters by search intent. For each cluster give:
+a suggested page title, target intent, and primary vs secondary keyword.
+Output as a table.</code></pre>
+      <h4>2. Content brief from SERP</h4>
+      <pre><code>Act as an SEO content strategist. For "[keyword]", create a content brief:
+target intent, suggested H1, H2/H3 outline covering all subtopics a top 2026
+page needs, 5 People Also Ask questions, and entities to mention.
+Keep it people-first.</code></pre>
+      <h4>3. Meta tags</h4>
+      <pre><code>Write 3 title tags (max 60 chars) and 3 meta descriptions (max 155 chars)
+for an article targeting "[keyword]". Front-load the keyword, make them
+click-worthy, avoid clickbait.</code></pre>
+      <h4>4. GEO optimization check</h4>
+      <pre><code>Review this article for AI-citation readiness. Does it answer the core
+question in the first 100 words? Are claims concise and quotable? Suggest
+edits so ChatGPT/Perplexity/Google AI Overview would cite it.</code></pre>
+      <div class="exercise"><strong>📝 Exercise 9:</strong> Cluster your 20-keyword list with Prompt #1, then generate one content brief with Prompt #2.</div>
+    </section>
+
+    <!-- ============ SECTION 10 ============ -->
+    <section id="s10">
+      <span class="sec-num">SECTION 10</span>
+      <h2 class="sec">Best SEO Tools of 2026</h2>
+      <div class="note">Pricing is approximate and changes — always check the vendor. Start free; pay when earning.</div>
+      <h3>💳 Premium tools</h3>
+      <div class="tbl"><table>
+        <tr><th>Tool</th><th>Key features</th><th>~Price/mo</th><th>Best use</th><th>Cons</th></tr>
+        <tr><td>Ahrefs</td><td>Backlinks, keywords, audit, gaps</td><td>~$129+</td><td>Backlink + keyword research</td><td>Pricey; no cheap tier</td></tr>
+        <tr><td>Semrush</td><td>All-in-one suite</td><td>~$140+</td><td>All-in-one marketing</td><td>Overwhelming; expensive</td></tr>
+        <tr><td>Surfer SEO</td><td>SERP-based content scoring</td><td>~$99+</td><td>On-page optimization</td><td>Over-optimization risk</td></tr>
+        <tr><td>Frase</td><td>AI briefs, optimization, GEO</td><td>~$45+</td><td>AI-assisted content</td><td>Smaller data set</td></tr>
+        <tr><td>Screaming Frog</td><td>Desktop crawler, audits</td><td>Free ≤500; ~£199/yr</td><td>Technical audits</td><td>Steep learning curve</td></tr>
+        <tr><td>SimilarWeb</td><td>Traffic &amp; market intel</td><td>Free tier; $$$</td><td>Competitive traffic data</td><td>Estimates; pricey</td></tr>
+      </table></div>
+      <h3>🆓 Free tools (start here)</h3>
+      <div class="tbl"><table>
+        <tr><th>Tool</th><th>Best use</th><th>Cons</th></tr>
+        <tr><td>Google Search Console</td><td>Track YOUR performance</td><td>Only your verified sites</td></tr>
+        <tr><td>Google Analytics 4</td><td>Traffic &amp; ROI</td><td>Steeper UI</td></tr>
+        <tr><td>Google Trends</td><td>Trend/seasonality validation</td><td>No absolute volume</td></tr>
+        <tr><td>Google Keyword Planner</td><td>Beginner keyword research</td><td>Volume in ranges</td></tr>
+        <tr><td>Bing Webmaster Tools</td><td>Bing/Copilot + free keyword tool</td><td>Smaller audience</td></tr>
+      </table></div>
+      <div class="tip">🥋 <strong>Starter stack ($0):</strong> Search Console + GA4 + Bing Webmaster + Keyword Planner + Screaming Frog (free) + SEOquake + MozBar.</div>
+      <div class="exercise"><strong>📝 Exercise 10:</strong> Set up Search Console + GA4 on a practice site; record your top 3 queries by impressions.</div>
+    </section>
+
+    <hr>
+
+    <!-- ============ SECTION 11 ============ -->
+    <section id="s11">
+      <span class="sec-num">SECTION 11</span>
+      <h2 class="sec">AI Websites That Help SEO</h2>
+      <div class="tbl"><table>
+        <tr><th>Tool</th><th>What it is</th><th>Practical SEO use cases</th></tr>
+        <tr><td>ChatGPT</td><td>General AI assistant</td><td>Outlines, clustering, meta tags, schema, repurposing</td></tr>
+        <tr><td>Claude</td><td>Long-text AI</td><td>Long-form drafting/editing, analyzing competitor articles</td></tr>
+        <tr><td>Gemini</td><td>Google's AI</td><td>Research, Google tasks, multimodal</td></tr>
+        <tr><td>Perplexity</td><td>AI answer engine w/ citations</td><td>Real-time research, finding sources/stats, recon</td></tr>
+        <tr><td>NotebookLM</td><td>Source-grounded notebook</td><td>Topic knowledge base, grounded Q&amp;A, audio summaries</td></tr>
+        <tr><td>Surfer SEO</td><td>Content optimization</td><td>Score drafts vs SERP, term/heading suggestions</td></tr>
+        <tr><td>Frase</td><td>AI content + briefs</td><td>SERP-based briefs, topic coverage, GEO</td></tr>
+        <tr><td>MarketMuse</td><td>Content intelligence</td><td>Topical authority planning, scoring, gaps</td></tr>
+        <tr><td>Jasper</td><td>AI writing platform</td><td>Brand-voice drafts, campaign content</td></tr>
+        <tr><td>Copy.ai</td><td>AI copywriting</td><td>Product descriptions, ad/social variants</td></tr>
+      </table></div>
+      <div class="new">🆕 <strong>2026 winning move:</strong> stack them — Perplexity (research) → ChatGPT/Claude (draft) → Surfer/Frase (optimize) → human expert (edit + add experience) → publish.</div>
+      <div class="exercise"><strong>📝 Exercise 11:</strong> Use Perplexity to research "top ranking factors for [your niche] 2026" and note which sources it cites (GEO in action).</div>
+    </section>
+
+    <!-- ============ SECTION 12 ============ -->
+    <section id="s12">
+      <span class="sec-num">SECTION 12</span>
+      <h2 class="sec">Content Marketing Masterclass</h2>
+      <p>The 2026 model: <strong>organize content into topic clusters to build topical authority.</strong></p>
+      <h3>Core concepts</h3>
+      <ul>
+        <li><strong>Topic cluster:</strong> related pages about one broad subject.</li>
+        <li><strong>Pillar page:</strong> the broad "hub" page.</li>
+        <li><strong>Cluster pages:</strong> deep subtopic pages linking back to the pillar.</li>
+        <li><strong>Semantic SEO:</strong> optimizing for meaning, entities, questions.</li>
+        <li><strong>Topical map:</strong> a blueprint of every page to "own" a topic.</li>
+      </ul>
+      <h3>Pillar–cluster model</h3>
+      <pre><code>            ┌─────────────────────────┐
+            │   PILLAR PAGE            │
+            │ "Complete Home Espresso" │
+            └─────────────────────────┘
+              ▲      ▲       ▲      ▲
+        ┌─────┘   ┌──┘       └──┐   └─────┐
+   ┌────────┐ ┌────────┐  ┌────────┐ ┌────────┐
+   │Froth   │ │Best    │  │Espresso│ │Cleaning│
+   │milk    │ │beans   │  │vs latte│ │machine │
+   └────────┘ └────────┘  └────────┘ └────────┘
+   (clusters link UP to pillar and SIDEWAYS to siblings)</code></pre>
+      <h3>Content that ranks in 2026 (checklist)</h3>
+      <div class="check">[ ] Match intent (study what ranks)
+[ ] Answer main question in first 100 words (GEO)
+[ ] Full topic coverage (semantic depth + PAA)
+[ ] First-hand experience / original data (E-E-A-T)
+[ ] Named expert author + bio
+[ ] Scannable H2/H3, short paragraphs
+[ ] Quotable, concise factual statements
+[ ] Internal links to pillar + siblings
+[ ] Relevant schema
+[ ] Original visuals, charts, tables
+[ ] Updated date + maintained freshness</div>
+      <div class="exercise"><strong>📝 Exercise 12:</strong> Build a topical map: 1 pillar + 10 cluster ideas, each with intent + target keyword.</div>
+    </section>
+
+    <!-- ============ SECTION 13 ============ -->
+    <section id="s13">
+      <span class="sec-num">SECTION 13</span>
+      <h2 class="sec">Local SEO Masterclass</h2>
+      <p><strong>Local SEO</strong> = ranking for location searches and in Google Maps / the local pack.</p>
+      <h3>Big 3 local factors</h3>
+      <p><strong>Relevance</strong> (matches search) · <strong>Distance</strong> (proximity) · <strong>Prominence</strong> (reviews, links, citations).</p>
+      <h3>Google Business Profile (free, #1 asset)</h3>
+      <div class="check">[ ] Claim &amp; verify
+[ ] Exact business name (no stuffing)
+[ ] Precise primary + secondary categories
+[ ] Complete NAP (matches website + everywhere)
+[ ] Hours, service areas, website, booking link
+[ ] 10+ quality photos
+[ ] Services/products with descriptions
+[ ] Regular posts
+[ ] Q&amp;A filled
+[ ] Collect &amp; respond to reviews</div>
+      <h3>Citations, Reviews, Local links, Content</h3>
+      <ul>
+        <li><strong>Citations:</strong> identical NAP everywhere (Yelp, directories). Tool: BrightLocal.</li>
+        <li><strong>Reviews:</strong> ask happy customers, respond to all, never buy fake ones.</li>
+        <li><strong>Local backlinks:</strong> chambers, sponsorships, local blogs, "best of [city]" lists.</li>
+        <li><strong>Local content:</strong> real, unique city/service pages (not thin doorway pages).</li>
+      </ul>
+      <div class="tip"><strong>Example:</strong> A new Austin plumber fully optimizes GBP, earns 30 genuine reviews in 3 months, consistent NAP on 20 directories, 3 local links → appears in the map pack for "emergency plumber Austin."</div>
+      <div class="exercise"><strong>📝 Exercise 13:</strong> Audit a business's GBP against the checklist; list 5 improvements + check NAP across 3 directories.</div>
+    </section>
+
+    <!-- ============ SECTION 14 ============ -->
+    <section id="s14">
+      <span class="sec-num">SECTION 14</span>
+      <h2 class="sec">SEO Audit Framework</h2>
+      <p>A systematic health check — a core paid service.</p>
+      <h3>5-pillar process</h3>
+      <h4>1. Technical</h4>
+      <div class="check">[ ] Crawl (Screaming Frog) → errors, redirects, duplicates
+[ ] Index status (GSC Pages report)
+[ ] robots.txt &amp; sitemap correct
+[ ] Core Web Vitals (PageSpeed)
+[ ] Mobile-friendly / HTTPS / canonicals
+[ ] Broken links / schema valid</div>
+      <h4>2. Content</h4>
+      <div class="check">[ ] Inventory all pages (URL, traffic, intent)
+[ ] Top performers / thin / outdated / duplicate
+[ ] Intent match on key pages
+[ ] Decide: KEEP / IMPROVE / MERGE / DELETE / REDIRECT</div>
+      <h4>3. Backlinks</h4>
+      <div class="check">[ ] Referring domains &amp; trend
+[ ] Link quality &amp; relevance
+[ ] Toxic links (disavow if clearly harmful)
+[ ] Anchor text distribution
+[ ] Link gap vs competitors</div>
+      <h4>4. Competitors &amp; 5. Local</h4>
+      <p>Keyword/content gaps + top pages + backlink prospects. For local: GBP, NAP, reviews, local links.</p>
+      <h3>Audit report template</h3>
+      <pre><code>1. Executive Summary (top 3 problems, top 3 opportunities, impact)
+2. Health Snapshot (traffic, rankings, metrics)
+3. Technical Findings (issue | severity | fix | priority)
+4. Content Findings (keep/improve/merge/delete)
+5. Backlink Findings
+6. Competitor Insights
+7. Prioritized 90-Day Action Plan (Impact × Effort)
+8. Appendix (crawl data, screenshots)</code></pre>
+      <div class="def">Severity: <span class="pill crit">Critical</span> <span class="pill hi">High</span> <span class="pill med">Medium</span> <span class="pill base">Low</span> — sort fixes by Impact × Ease.</div>
+      <div class="exercise"><strong>📝 Exercise 14:</strong> Run a mini-audit on a small site using the 5 pillars; produce a 1-page summary with top 3 critical issues + fixes.</div>
+    </section>
+
+    <!-- ============ SECTION 15 ============ -->
+    <section id="s15">
+      <span class="sec-num">SECTION 15</span>
+      <h2 class="sec">SEO Client Acquisition (Get Paid)</h2>
+      <h3>Two paths</h3>
+      <p><strong>Freelancer</strong> (sell your time, high margin) vs <strong>Agency</strong> (team/systems, scale). Plus in-house jobs &amp; your own niche sites.</p>
+      <h3>How providers get clients</h3>
+      <ol>
+        <li>Niche down ("SEO for dentists").</li>
+        <li>Proof (case studies, ranking sites, testimonials).</li>
+        <li>Outreach + free mini-audit (high conversion).</li>
+        <li>Content / personal brand (inbound leads).</li>
+        <li>Referrals &amp; partnerships.</li>
+        <li>Marketplaces (Upwork/Fiverr) to start.</li>
+      </ol>
+      <h3>Pricing models</h3>
+      <div class="tbl"><table>
+        <tr><th>Model</th><th>How it works</th><th>Typical range*</th><th>Best for</th></tr>
+        <tr><td>Hourly</td><td>Bill per hour</td><td>$50–$200+/hr</td><td>Consulting</td></tr>
+        <tr><td>Monthly retainer</td><td>Fixed ongoing fee</td><td>$500–$10,000+/mo</td><td>Most clients</td></tr>
+        <tr><td>Project-based</td><td>Fixed scope</td><td>$500–$10,000+</td><td>Audits, migrations</td></tr>
+        <tr><td>Performance</td><td>Tied to results</td><td>Varies</td><td>Experienced only (risky)</td></tr>
+      </table></div>
+      <p style="font-size:13px;color:var(--muted)">*Varies massively by market, niche, experience. Start lower to build proof, then raise rates.</p>
+      <h3>Proposal structure</h3>
+      <pre><code>1. Their goals + current situation
+2. Mini-audit findings (problems + opportunities)
+3. Proposed strategy (what + why)
+4. Deliverables &amp; timeline
+5. Pricing + 2–3 packages
+6. Expected outcomes (realistic — SEO takes months)
+7. Why you / proof / next steps</code></pre>
+      <div class="warn">⚠️ SEO results take <strong>3–6 months</strong>. Never guarantee "#1 in 30 days" — that's a scam red flag.</div>
+      <div class="exercise"><strong>📝 Exercise 15:</strong> Write a 1-page mock proposal using your Exercise 14 audit as findings; pick a pricing model + justify it.</div>
+    </section>
+
+    <hr>
+
+    <!-- ============ SECTION 16 ============ -->
+    <section id="s16">
+      <span class="sec-num">SECTION 16</span>
+      <h2 class="sec">Practical SEO Projects (10)</h2>
+      <div class="tbl"><table>
+        <tr><th>#</th><th>Project</th><th>Goal</th><th>Tools</th></tr>
+        <tr><td>1</td><td>Launch practice site</td><td>Sandbox to practice</td><td>WordPress.com, GSC, GA4</td></tr>
+        <tr><td>2</td><td>Keyword research map</td><td>30 winnable keywords</td><td>Keyword Planner, Keyword Surfer</td></tr>
+        <tr><td>3</td><td>Write &amp; optimize one post</td><td>Rank a long-tail</td><td>Docs, on-page checklist, GSC</td></tr>
+        <tr><td>4</td><td>Technical audit</td><td>Find &amp; fix issues</td><td>Screaming Frog, PageSpeed</td></tr>
+        <tr><td>5</td><td>Build a topic cluster</td><td>Topical authority</td><td>Topical map, CMS</td></tr>
+        <tr><td>6</td><td>Competitor teardown</td><td>Reverse-engineer a winner</td><td>SimilarWeb, SEOquake, Ahrefs free</td></tr>
+        <tr><td>7</td><td>Get first backlink</td><td>1 white-hat link</td><td>Featured.com/Qwoted</td></tr>
+        <tr><td>8</td><td>Local SEO setup</td><td>Optimize a GBP</td><td>Google Business Profile</td></tr>
+        <tr><td>9</td><td>GEO experiment</td><td>Get AI-cited</td><td>ChatGPT, Perplexity</td></tr>
+        <tr><td>10</td><td>Full audit + mock report</td><td>Practice the paid service</td><td>Section 14 + Looker Studio</td></tr>
+      </table></div>
+      <div class="exercise"><strong>📝 Exercise 16:</strong> Do Projects 1–3 this week — the foundation for everything else.</div>
+    </section>
+
+    <!-- ============ SECTION 17 ============ -->
+    <section id="s17">
+      <span class="sec-num">SECTION 17</span>
+      <h2 class="sec">90-Day Learning Roadmap</h2>
+      <h3>🟢 Weeks 1–4 — Beginner</h3>
+      <div class="tbl"><table>
+        <tr><th>Week</th><th>Focus</th><th>Project</th></tr>
+        <tr><td>1</td><td>Fundamentals; set up site</td><td>Project 1 + Exercise 1</td></tr>
+        <tr><td>2</td><td>Intent + keyword research</td><td>Project 2</td></tr>
+        <tr><td>3</td><td>On-page SEO; first post</td><td>Project 3</td></tr>
+        <tr><td>4</td><td>Content + topic clusters</td><td>Start Project 5</td></tr>
+      </table></div>
+      <p><strong>Milestone:</strong> live site with 2–3 optimized, indexed posts.</p>
+      <h3>🟡 Weeks 5–8 — Intermediate</h3>
+      <div class="tbl"><table>
+        <tr><th>Week</th><th>Focus</th><th>Project</th></tr>
+        <tr><td>5</td><td>Technical SEO; first crawl</td><td>Project 4</td></tr>
+        <tr><td>6</td><td>Competitor + gap analysis</td><td>Project 6</td></tr>
+        <tr><td>7</td><td>Build full topic cluster</td><td>Finish Project 5</td></tr>
+        <tr><td>8</td><td>AI SEO workflows + prompts</td><td>Exercise 9</td></tr>
+      </table></div>
+      <p><strong>Milestone:</strong> content hub + competitor teardown + clean technical audit.</p>
+      <h3>🔴 Weeks 9–12 — Advanced</h3>
+      <div class="tbl"><table>
+        <tr><th>Week</th><th>Focus</th><th>Project</th></tr>
+        <tr><td>9</td><td>Link building + digital PR</td><td>Project 7</td></tr>
+        <tr><td>10</td><td>Local SEO</td><td>Project 8</td></tr>
+        <tr><td>11</td><td>GEO + AI Overview optimization</td><td>Project 9</td></tr>
+        <tr><td>12</td><td>Full audit + reporting + clients</td><td>Project 10 + Exercise 15</td></tr>
+      </table></div>
+      <p><strong>Milestone:</strong> portfolio = ranking site + 1 backlink + full audit + mock proposal. <strong>You're hireable.</strong></p>
+    </section>
+
+    <!-- ============ SECTION 18 ============ -->
+    <section id="s18">
+      <span class="sec-num">SECTION 18</span>
+      <h2 class="sec">Expert-Level Strategies</h2>
+      <ul>
+        <li><strong>Topical Authority:</strong> cover an entire topic comprehensively; plan 50–200 interconnected pages before publishing.</li>
+        <li><strong>Entity SEO:</strong> optimize for <em>things</em> — Organization/Person schema, consistent brand, Wikidata presence.</li>
+        <li><strong>Semantic SEO:</strong> semantic completeness — cover related concepts + all sub-questions (MarketMuse/Frase).</li>
+        <li><strong>Programmatic SEO:</strong> data + template + quality guardrails; each page must add unique value (never thin doorway pages).</li>
+      </ul>
+      <h3>AI Search Optimization / GEO playbook</h3>
+      <div class="check">[ ] Answer the core question in first 100 words (extractable)
+[ ] Question-style headings mirroring how people ask AI
+[ ] Concise, factual, quotable claims (stats, definitions)
+[ ] Structured data for machine context
+[ ] Brand entity recognition + third-party mentions
+[ ] Real experience + original data (E-E-A-T)
+[ ] Keep content fresh &amp; accurate
+[ ] Track citation share across AI engines</div>
+      <ul>
+        <li><strong>Google AI Overview Optimization:</strong> direct answers + semantic completeness + multimodal; strong organic rankings still feed retrieval.</li>
+        <li><strong>Brand SEO:</strong> build branded search demand + mentions — a top 2026 differentiator.</li>
+        <li><strong>Knowledge Graph SEO:</strong> Organization schema, sameAs links, consistent NAP, authoritative mentions → knowledge panel.</li>
+      </ul>
+      <div class="exercise"><strong>📝 Exercise 18:</strong> Apply the GEO playbook to one post; ask the target question in ChatGPT &amp; Perplexity weekly and log citations.</div>
+    </section>
+
+    <!-- ============ SECTION 19 ============ -->
+    <section id="s19">
+      <span class="sec-num">SECTION 19</span>
+      <h2 class="sec">SEO Mistakes to Avoid (+ fixes)</h2>
+      <h3>🟢 Beginner</h3>
+      <div class="tbl"><table>
+        <tr><th>Mistake</th><th>Fix</th></tr>
+        <tr><td>Keyword stuffing</td><td>Write for humans; natural variations</td></tr>
+        <tr><td>Ignoring search intent</td><td>Study what ranks; match it</td></tr>
+        <tr><td>Only high-volume head terms</td><td>Start with winnable long-tail</td></tr>
+        <tr><td>Thin content</td><td>Cover topic fully + add value</td></tr>
+        <tr><td>No GSC/GA4</td><td>Set both up day one</td></tr>
+        <tr><td>Expecting instant results</td><td>SEO takes 3–6 months</td></tr>
+      </table></div>
+      <h3>🟡 Intermediate</h3>
+      <div class="tbl"><table>
+        <tr><th>Mistake</th><th>Fix</th></tr>
+        <tr><td>Weak internal linking</td><td>Build clusters; link related pages</td></tr>
+        <tr><td>Cannibalization/duplicates</td><td>Consolidate; canonicals; one page per intent</td></tr>
+        <tr><td>Ignoring technical health</td><td>Regular crawls + CWV checks</td></tr>
+        <tr><td>Raw AI content</td><td>AI-assisted + human-edited + expertise</td></tr>
+        <tr><td>Chasing link quantity</td><td>Prioritize relevant, authoritative links</td></tr>
+      </table></div>
+      <h3>🔴 Advanced</h3>
+      <div class="tbl"><table>
+        <tr><th>Mistake</th><th>Fix</th></tr>
+        <tr><td>Thin programmatic pages</td><td>Unique value per page; prune low-value</td></tr>
+        <tr><td>Over-optimized anchors</td><td>Diversify; keep natural</td></tr>
+        <tr><td>Ignoring brand/entity</td><td>Invest in PR, mentions, Knowledge Graph</td></tr>
+        <tr><td>Ignoring AI/GEO</td><td>Add GEO structure + track citations</td></tr>
+        <tr><td>No business-outcome metrics</td><td>Report leads/sales, not just rankings</td></tr>
+      </table></div>
+      <div class="warn">⚠️ <strong>Never touch black-hat:</strong> buying links, PBNs, cloaking, hidden text, doorway pages, spun content, fake reviews. Penalties can destroy a site.</div>
+      <div class="exercise"><strong>📝 Exercise 19:</strong> Review your practice site against all three tables; fix the top 5 mistakes.</div>
+    </section>
+
+    <!-- ============ SECTION 20 ============ -->
+    <section id="s20">
+      <span class="sec-num">SECTION 20</span>
+      <h2 class="sec">Complete SEO Playbook (7 templates)</h2>
+      <h3>1) Master SEO Checklist</h3>
+      <div class="check">FOUNDATION
+[ ] GSC + GA4 + Bing Webmaster set up
+[ ] HTTPS, mobile, sitemap, robots.txt correct
+KEYWORDS
+[ ] Intent-mapped, clustered list
+ON-PAGE (per page)
+[ ] Title, meta, URL, headings, internal links, schema, images
+CONTENT
+[ ] Intent match, full coverage, E-E-A-T, answer-first
+TECHNICAL
+[ ] CWV green, no index errors, clean redirects
+OFF-PAGE
+[ ] Quality backlinks + brand mentions
+AI/GEO
+[ ] Quotable, structured, schema-rich, citation-tracked
+MEASURE
+[ ] Rankings, clicks, conversions monthly</div>
+      <h3>2) SEO Workflow (monthly SOP)</h3>
+      <pre><code>1. AUDIT (technical + content + backlinks)
+2. RESEARCH (keywords + competitor gaps)
+3. PLAN (prioritize by Impact × Effort)
+4. CREATE (publish/optimize)
+5. BUILD (links + mentions, white-hat)
+6. OPTIMIZE (GEO + internal links)
+7. MEASURE (GSC + GA4; report)
+8. REPEAT</code></pre>
+      <h3>3) Tool Stack</h3>
+      <pre><code>FREE: GSC, GA4, Bing Webmaster, Keyword Planner, Trends,
+      Screaming Frog (≤500), PageSpeed, Rich Results Test,
+      SEOquake, MozBar, Looker Studio
+PAID (when earning): Ahrefs or Semrush, Surfer or Frase, BrightLocal
+AI: ChatGPT, Claude, Gemini, Perplexity, NotebookLM</code></pre>
+      <h3>4) Competitor Analysis Template</h3>
+      <pre><code>Competitor: ____  URL: ____
+Est. organic traffic: ____   Referring domains: ____
+# ranking keywords: ____   Top page: ____
+Avg content depth: ____   Publishing freq: ____
+KEYWORD GAPS: ____
+CONTENT GAPS: ____
+LINK GAPS: ____
+TOP OPPORTUNITIES (Impact × Ease): 1.__ 2.__ 3.__</code></pre>
+      <h3>5) Content Template (brief)</h3>
+      <pre><code>Working title: ____  Primary keyword: ____  Intent: ____
+Secondary keywords/cluster: ____
+Answer-first summary (first 100 words): ____
+Outline: H1 ____ | H2s ____ | H3s ____
+People Also Ask: ____
+Entities to mention: ____
+Internal links (to/from): ____
+Original data / experience: ____
+Author + credentials: ____  Schema: ____</code></pre>
+      <h3>6) Backlink Template (tracker)</h3>
+      <pre><code>Prospect site | URL | Authority | Relevance | Tactic
+(guest/PR/broken/resource/insertion) | Contact | Status |
+Date contacted | Result</code></pre>
+      <h3>7) Audit Template (deliverable)</h3>
+      <pre><code>1. Executive Summary
+2. Snapshot (traffic, rankings, metrics)
+3. Technical (issue | severity | fix | priority)
+4. Content (keep/improve/merge/delete)
+5. Backlinks (profile + opportunities)
+6. Competitors (gaps + benchmarks)
+7. 90-Day Action Plan (Impact × Effort)
+8. Appendix</code></pre>
+
+      <h3>🏆 How to become a top 1% SEO</h3>
+      <ol>
+        <li>Master fundamentals cold — the 1% are exceptional at basics, not gimmicks.</li>
+        <li>Do real reps — hundreds over 2–3 years.</li>
+        <li>Specialize — own a niche or skill.</li>
+        <li>Stay 2026-current — follow Google Search Central, test AI Overviews/GEO.</li>
+        <li>Measure business outcomes — revenue/leads, not vanity rankings.</li>
+        <li>Build a personal brand — inbound &gt; cold outreach.</li>
+        <li>Stay 100% white-hat.</li>
+        <li>Develop judgment — know what matters most right now.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <p><strong>Complete SEO Mastery Course — 2026 Edition.</strong> Educational reference compiled from current industry sources and Google guidance; statistics (e.g., AI Overview coverage) are directional and vary by source/query type. White-hat methods only.</p>
+      <p>Your next 3 actions: (1) Do Projects 1–3. (2) Follow the 90-Day Roadmap. (3) Build your portfolio.</p>
+    </footer>
+  </main>
+</div>
+</body>
+</html>
